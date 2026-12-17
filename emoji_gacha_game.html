@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17132f">
+<title>EMOJI GACHA FESTIVAL</title>
+<style>
+:root{--bg:#100e20;--panel:#1c1933;--panel2:#262144;--text:#f8f5ff;--muted:#b7b0d2;--accent:#a78bfa;--accent2:#f6c85f;--line:#393254;--n:#a9b1c5;--r:#65b9ff;--sr:#d18cff;--ssr:#ffd36b;--safe-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{min-height:100%;background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0;min-height:100vh;color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:radial-gradient(ellipse at 50% -15%,#43316d 0%,#1d1939 37%,var(--bg) 76%);padding-bottom:calc(24px + var(--safe-bottom))}button,input,select{font:inherit}button{cursor:pointer;color:inherit;-webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}input,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.app{width:min(100%,760px);margin:0 auto;padding:18px 14px 32px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 2px 18px}.brand{display:flex;align-items:center;gap:10px}.brand-icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(140deg,#b28cff,#7652d8);box-shadow:0 7px 24px #9a72ff55;font-size:23px}.brand h1{font-size:17px;letter-spacing:.07em;margin:0;font-weight:900}.brand small{display:block;color:#c9bee9;font-size:10px;letter-spacing:.18em;margin-top:2px}.top-pill{background:#ffffff12;border:1px solid #ffffff20;border-radius:999px;padding:8px 11px;color:#e7ddff;font-size:11px;font-weight:700;white-space:nowrap}.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#433075,#28234a 55%,#1e274c);border:1px solid #8f74ca55;border-radius:25px;padding:22px 20px 20px;box-shadow:0 16px 40px #07061166}.hero:after{content:"✦";position:absolute;right:19px;top:8px;font-size:82px;color:#ffffff12;transform:rotate(15deg)}.eyebrow{font-size:10px;letter-spacing:.22em;color:#e6d8ff;font-weight:800}.hero h2{font-size:26px;line-height:1.2;margin:8px 0 7px;font-weight:950;letter-spacing:.01em}.hero p{margin:0;color:#d0c7e9;font-size:12px;line-height:1.7;max-width:440px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}.stat{background:#100d253d;border:1px solid #ffffff18;border-radius:14px;padding:10px 8px;text-align:center}.stat strong{display:block;font-size:19px;font-variant-numeric:tabular-nums}.stat span{font-size:10px;color:#c5bbdf}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0 14px;padding:5px;background:#17142b;border:1px solid var(--line);border-radius:16px}.tab{border:0;border-radius:11px;background:transparent;padding:12px 8px;color:#aaa2c5;font-size:13px;font-weight:800}.tab.active{background:linear-gradient(120deg,#9570ed,#7051ca);color:white;box-shadow:0 5px 16px #8062d34d}.section{display:none}.section.active{display:block}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:20px 3px 11px}.section-head h3{font-size:17px;margin:0}.section-head p{font-size:11px;color:var(--muted);margin:4px 0 0}.banner{background:linear-gradient(130deg,#30254e,#201d38);border:1px solid #554577;border-radius:18px;padding:16px;margin-bottom:12px}.banner-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.banner-title strong{font-size:14px}.rate-chip{font-size:10px;border-radius:999px;background:#ffffff12;padding:5px 8px;color:#e9ddff}.spotlight{height:136px;display:flex;align-items:center;justify-content:center;position:relative;margin:6px 0 14px;overflow:hidden;border-radius:15px;background:radial-gradient(circle,#65519a 0%,#342858 50%,#241e3e 100%);border:1px solid #8d72c655}.spotlight:before,.spotlight:after{content:"✦　✧　✦";position:absolute;color:#fff8;font-size:12px;letter-spacing:13px}.spotlight:before{top:15px;left:12px}.spotlight:after{bottom:13px;right:12px}.orb{width:91px;height:91px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff4b2,#e9a8ff 48%,#8b7cff);box-shadow:0 0 26px #d9b1ff88,0 0 65px #b38bff55;font-size:48px;animation:float 3s ease-in-out infinite}.orb.spinning{animation:spin .65s ease-in-out infinite}@keyframes float{50%{transform:translateY(-5px)}}@keyframes spin{0%{transform:rotate(0) scale(.8)}50%{transform:rotate(180deg) scale(1.12)}100%{transform:rotate(360deg) scale(.8)}}.pull-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.pull-btn{border:0;border-radius:14px;padding:14px 9px;font-weight:900;box-shadow:0 6px 16px #0003;transition:transform .12s,filter .12s}.pull-btn:active{transform:scale(.98)}.pull-btn.single{background:linear-gradient(120deg,#e9c979,#d69d43);color:#34220a}.pull-btn.ten{background:linear-gradient(120deg,#b99aff,#8666e1);color:#fff}.pull-btn:disabled{filter:grayscale(.6);opacity:.65;cursor:wait}.pull-btn span{display:block;font-size:10px;font-weight:600;margin-top:3px;opacity:.8}.rates{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.rate{display:flex;align-items:center;gap:5px;background:#ffffff0c;border:1px solid #ffffff16;border-radius:999px;padding:6px 9px;font-size:10px;color:#ddd5ef}.dot{width:7px;height:7px;border-radius:50%;display:inline-block}.dot.n{background:var(--n)}.dot.r{background:var(--r)}.dot.sr{background:var(--sr)}.dot.ssr{background:var(--ssr)}.note{font-size:10px;color:#9c94b5;line-height:1.65;margin:10px 2px}.filter-panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:13px;margin-bottom:12px}.filter-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.field label{display:block;color:#bcb3d4;font-size:10px;font-weight:700;margin:0 0 6px 2px}.field select,.field input{width:100%;background:#121025;border:1px solid #443b60;border-radius:10px;color:#f8f5ff;padding:10px 11px;outline:none;font-size:12px;min-width:0}.field select:focus,.field input:focus{border-color:#a78bfa}.filter-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px}.check-label{font-size:11px;color:#d0c8e3;display:flex;align-items:center;gap:7px}.check-label input{accent-color:#a78bfa;width:16px;height:16px}.reset-filter{border:0;background:transparent;color:#bba9ef;font-size:10px;text-decoration:underline;padding:5px}.collection-summary{display:flex;align-items:center;justify-content:space-between;color:#c8bfdc;font-size:11px;margin:10px 3px}.collection-summary strong{color:white}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.char-card{position:relative;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:0;background:linear-gradient(155deg,#292443,#1c1932);border:1px solid #494064;border-radius:16px;padding:11px 7px 10px;text-align:center;overflow:hidden;transition:transform .15s,border-color .15s}.char-card:active{transform:scale(.97)}.char-card.unknown{filter:saturate(.25)}.char-card.rarity-SSR{border-color:#9e7a42;background:linear-gradient(155deg,#493b2a,#29213a)}.char-card.rarity-SR{border-color:#785496}.char-card .emoji{font-size:37px;line-height:1.25;min-height:49px;display:grid;place-items:center;margin:2px 0 7px}.char-card .char-name{font-size:11px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rarity-label{display:inline-block;font-size:9px;font-weight:900;letter-spacing:.05em;padding:3px 7px;border-radius:999px;margin-top:6px;background:#ffffff14;color:var(--n)}.rarity-label.R{color:var(--r);background:#65b9ff18}.rarity-label.SR{color:var(--sr);background:#d18cff18}.rarity-label.SSR{color:var(--ssr);background:#ffd36b1c}.owned-count{font-size:9px;color:#aaa2c1;margin-top:6px}.unknown .emoji{opacity:.45}.unknown .char-name{color:#b0a9c1}.empty{grid-column:1/-1;text-align:center;color:#a9a1bf;padding:35px 10px;background:var(--panel);border:1px dashed #51476b;border-radius:15px;font-size:12px}.modal-backdrop{position:fixed;inset:0;z-index:20;background:#080611d9;display:none;align-items:center;justify-content:center;padding:16px;padding-bottom:calc(16px + var(--safe-bottom));backdrop-filter:blur(8px)}.modal-backdrop.show{display:flex}.modal{width:min(100%,510px);max-height:90vh;overflow:auto;background:linear-gradient(155deg,#30284f,#17142b);border:1px solid #7861aa;border-radius:23px;padding:17px;box-shadow:0 22px 80px #0009;animation:pop .25s ease-out}@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}.modal-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.modal-top h3{font-size:16px;margin:0}.close{width:32px;height:32px;border:1px solid #ffffff22;border-radius:50%;background:#ffffff10;font-size:18px}.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.result-card{border-radius:15px;padding:12px 7px;text-align:center;background:linear-gradient(155deg,#3c335c,#211d3a);border:1px solid #655881;animation:reveal .35s both}.result-card:nth-child(2n){animation-delay:.06s}.result-card.rarity-SSR{border-color:#d7ac60;background:linear-gradient(155deg,#66502e,#30243b)}.result-card.rarity-SR{border-color:#a876c7}.result-card .emoji{font-size:43px}.result-card .name{font-weight:900;font-size:12px;margin:4px 0}.result-card .rarity-label{margin-top:3px}@keyframes reveal{from{opacity:0;transform:translateY(10px) scale(.93)}to{opacity:1;transform:translateY(0) scale(1)}}.result-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px}.result-footer p{font-size:10px;color:#c4badc;margin:0}.primary-btn{border:0;border-radius:12px;padding:11px 18px;background:linear-gradient(120deg,#b99aff,#8060dc);font-size:12px;font-weight:900}.detail-card{text-align:center;padding:18px 10px}.detail-emoji{font-size:76px;line-height:1.3}.detail-name{font-size:19px;font-weight:950;margin:7px}.detail-desc{font-size:12px;color:#c5bbda;line-height:1.7;margin:10px auto;max-width:330px}.detail-owned{font-size:11px;color:#b6acd0}.footer{text-align:center;color:#77708e;font-size:10px;margin:24px 0 4px}.toast{position:fixed;left:50%;bottom:calc(18px + var(--safe-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f1e9ff;color:#30254a;padding:10px 15px;border-radius:999px;font-size:11px;font-weight:800;box-shadow:0 8px 30px #0007;transition:.2s;z-index:30;white-space:nowrap}.toast.show{transform:translate(-50%,0);opacity:1}
+@media(min-width:600px){.app{padding:24px 22px 40px}.hero{padding:27px 27px 23px}.hero h2{font-size:31px}.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.char-card{padding:14px 9px}.char-card .emoji{font-size:43px;min-height:55px}.char-card .char-name{font-size:12px}.result-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.result-card .emoji{font-size:38px}}
+@media(max-width:360px){.app{padding-left:10px;padding-right:10px}.grid{gap:6px}.char-card{padding:9px 4px}.char-card .emoji{font-size:32px}.char-card .char-name{font-size:10px}.hero h2{font-size:23px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="brand-icon">🎰</div><div><h1>EMOJI GACHA</h1><small>FESTIVAL · COLLECTION GAME</small></div></div>
+    <div class="top-pill">✨ ALL PULLS FREE</div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">WELCOME TO THE GACHA WORLD</div>
+    <h2>キミだけの仲間を<br>集めよう！</h2>
+    <p>何が出るかは運しだい。たくさんガチャを回して、全キャラクターのコンプリートを目指そう！</p>
+    <div class="stats">
+      <div class="stat"><strong id="statOwned">0/20</strong><span>図鑑登録数</span></div>
+      <div class="stat"><strong id="statPulls">0</strong><span>累計ガチャ回数</span></div>
+      <div class="stat"><strong id="statSSR">0</strong><span>SSR獲得数</span></div>
+    </div>
+  </section>
+
+  <nav class="tabs" aria-label="画面切り替え">
+    <button type="button" class="tab active" data-tab="gacha">🎁 ガチャ</button>
+    <button type="button" class="tab" data-tab="book">📖 キャラクター図鑑</button>
+  </nav>
+
+  <main>
+    <section class="section active" id="gachaSection">
+      <div class="section-head"><div><h3>ガチャを回そう！</h3><p>単発も10連もいつでも無料！</p></div><span class="rate-chip">全20キャラクター</span></div>
+      <div class="banner">
+        <div class="banner-title"><strong>✨ レギュラーガチャ</strong><span class="rate-chip">PICK UP NONE</span></div>
+        <div class="spotlight"><div class="orb" id="orb">🎁</div></div>
+        <div class="pull-actions">
+          <button type="button" class="pull-btn single" id="singleBtn">1回ガチャ<span>キャラクターを1人獲得</span></button>
+          <button type="button" class="pull-btn ten" id="tenBtn">10連ガチャ<span>一気に10人獲得！</span></button>
+        </div>
+        <div class="rates">
+          <span class="rate"><i class="dot ssr"></i>SSR 10%</span>
+          <span class="rate"><i class="dot sr"></i>SR 15%</span>
+          <span class="rate"><i class="dot r"></i>R 30%</span>
+          <span class="rate"><i class="dot n"></i>N 45%</span>
+        </div>
+      </div>
+      <p class="note">※各キャラクターの排出率は、レア度ごとの確率をそのレア度のキャラクター数で均等に分けています。10連に確定枠はありません。ガチャ結果と図鑑の登録状況は、この端末のブラウザに保存されます。</p>
+    </section>
+
+    <section class="section" id="bookSection">
+      <div class="section-head"><div><h3>キャラクター図鑑</h3><p>タップするとキャラクターの詳細を確認できます。</p></div><span class="rate-chip" id="bookCount">0 / 20 登録</span></div>
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="field"><label for="rarityFilter">レア度で絞り込み</label><select id="rarityFilter"><option value="ALL">すべて</option><option value="SSR">SSR</option><option value="SR">SR</option><option value="R">R</option><option value="N">N</option></select></div>
+          <div class="field"><label for="sortSelect">並べ替え</label><select id="sortSelect"><option value="rarity-desc">レア度が高い順</option><option value="rarity-asc">レア度が低い順</option><option value="owned-desc">所持数が多い順</option><option value="name-asc">名前順</option></select></div>
+        </div>
+        <div class="field" style="margin-top:10px"><label for="searchInput">キャラクター名で検索</label><input id="searchInput" type="search" placeholder="名前を入力..." autocomplete="off"></div>
+        <div class="filter-bottom"><label class="check-label"><input id="ownedOnly" type="checkbox"> 所持キャラのみ表示</label><button type="button" class="reset-filter" id="resetFilters">フィルターをリセット</button></div>
+      </div>
+      <div class="collection-summary"><span>表示中：<strong id="visibleCount">20</strong> キャラクター</span><span>登録済み：<strong id="registeredCount">0</strong> / 20</span></div>
+      <div class="grid" id="characterGrid"></div>
+    </section>
+  </main>
+  <footer class="footer">EMOJI GACHA FESTIVAL · HAVE FUN!</footer>
+</div>
+
+<div class="modal-backdrop" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+  <div class="modal">
+    <div class="modal-top"><h3 id="resultTitle">🎉 ガチャ結果！</h3><button type="button" class="close" id="closeResult" aria-label="閉じる">×</button></div>
+    <div class="result-grid" id="resultGrid"></div>
+    <div class="result-footer"><p id="resultSummary">新しい仲間をゲット！</p><button type="button" class="primary-btn" id="resultDone">OK！</button></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailName">
+  <div class="modal">
+    <div class="modal-top"><h3>キャラクター詳細</h3><button type="button" class="close" id="closeDetail" aria-label="閉じる">×</button></div>
+    <div class="detail-card"><div class="detail-emoji" id="detailEmoji">❔</div><div class="detail-name" id="detailName">？？？</div><span class="rarity-label" id="detailRarity">N</span><p class="detail-desc" id="detailDesc"></p><div class="detail-owned" id="detailOwned"></div></div>
+    <div style="text-align:center"><button type="button" class="primary-btn" id="detailDone">閉じる</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+  const characters = [
+    {id:1,name:'ケロ隊長',emoji:'🐸',rarity:'N',desc:'池の平和を守る、ちょっと頼りない隊長。'},
+    {id:2,name:'プリン王子',emoji:'🍮',rarity:'N',desc:'ぷるぷるボディが自慢。甘いものには目がない。'},
+    {id:3,name:'たこ丸',emoji:'🐙',rarity:'N',desc:'足は多いけど、忘れ物も多い。'},
+    {id:4,name:'ピヨ助',emoji:'🐤',rarity:'N',desc:'いつか大空を飛ぶことを夢見るヒヨコ。'},
+    {id:5,name:'キノコ先生',emoji:'🍄',rarity:'N',desc:'森のことなら何でも知っている物知り。'},
+    {id:6,name:'こおり玉',emoji:'🧊',rarity:'N',desc:'ひんやり冷静。暑い場所はちょっと苦手。'},
+    {id:7,name:'ねこパンチ',emoji:'🐱',rarity:'N',desc:'小さなパンチでも気持ちは一人前。'},
+    {id:8,name:'クロワッサン',emoji:'🥐',rarity:'N',desc:'香ばしい香りでみんなを幸せにする。'},
+    {id:9,name:'キツネ忍者',emoji:'🦊',rarity:'R',desc:'木の葉に隠れて任務をこなす、すばやい忍者。'},
+    {id:10,name:'ミニドラゴン',emoji:'🐉',rarity:'R',desc:'まだ小さいけれど、炎を吐く練習中。'},
+    {id:11,name:'まほう使い',emoji:'🧙',rarity:'R',desc:'不思議な呪文を研究している魔法使い。'},
+    {id:12,name:'ロケットくん',emoji:'🚀',rarity:'R',desc:'宇宙の果てまで飛んでいきたい冒険家。'},
+    {id:13,name:'ティラノ先輩',emoji:'🦖',rarity:'R',desc:'迫力満点。でも後輩には意外と優しい。'},
+    {id:14,name:'イルカ隊員',emoji:'🐬',rarity:'R',desc:'海のパトロールが日課の頼れる隊員。'},
+    {id:15,name:'虹色ユニコーン',emoji:'🦄',rarity:'SR',desc:'虹のかけらから生まれた、奇跡のユニコーン。'},
+    {id:16,name:'ナイト伯爵',emoji:'🧛',rarity:'SR',desc:'夜の世界を優雅に旅する、気品ある伯爵。'},
+    {id:17,name:'蒼炎の竜',emoji:'🐲',rarity:'SR',desc:'青い炎を操る、古代から伝わる竜。'},
+    {id:18,name:'メカガーディアン',emoji:'🤖',rarity:'SR',desc:'みんなを守るために作られた高性能ロボット。'},
+    {id:19,name:'星喰いルミナ',emoji:'🌌',rarity:'SSR',desc:'星々の輝きを集める、伝説級の存在。'},
+    {id:20,name:'黄金の王',emoji:'👑',rarity:'SSR',desc:'黄金の城を治める、気高き王。'}
+  ];
+  const rarityOrder = {N:1,R:2,SR:3,SSR:4};
+  const rarityClass = {N:'N',R:'R',SR:'SR',SSR:'SSR'};
+  const rarityWeights = [{rarity:'N',weight:45},{rarity:'R',weight:30},{rarity:'SR',weight:15},{rarity:'SSR',weight:10}];
+  const defaultState = {owned:{},totalPulls:0,ssrCount:0};
+  let state = loadState();
+  let isPulling = false;
+  let toastTimer = null;
+  const $ = (id) => document.getElementById(id);
+
+  // iOS Safari normally synthesizes a click after touchend. Some embedded
+  // browser previews do not, so handle a short, unmoved touch explicitly and
+  // suppress the duplicate synthetic click. Keyboard/mouse clicks still work.
+  function onTap(element, handler){
+    let startX = 0, startY = 0, moved = false, touching = false, lastTouchEnd = 0;
+    element.addEventListener('touchstart', event => {
+      const touch = event.changedTouches && event.changedTouches[0];
+      if(!touch) return;
+      startX = touch.clientX; startY = touch.clientY; moved = false; touching = true;
+    }, {passive:true});
+    element.addEventListener('touchmove', event => {
+      const touch = event.changedTouches && event.changedTouches[0];
+      if(touch && (Math.abs(touch.clientX-startX)>12 || Math.abs(touch.clientY-startY)>12)) moved = true;
+    }, {passive:true});
+    element.addEventListener('touchend', event => {
+      if(!touching) return;
+      lastTouchEnd = Date.now();
+      if(!moved){
+        if(event.cancelable) event.preventDefault();
+        handler(event);
+      }
+      touching = false;
+    }, {passive:false});
+    element.addEventListener('touchcancel', () => { touching = false; moved = true; }, {passive:true});
+    element.addEventListener('click', event => {
+      if(Date.now()-lastTouchEnd < 800){ event.preventDefault(); return; }
+      handler(event);
+    });
+  }
+
+  function loadState(){
+    try {
+      const raw = localStorage.getItem('emojiGachaFestivalSave_v1');
+      if(!raw) return structuredCloneSafe(defaultState);
+      const parsed = JSON.parse(raw);
+      return {owned:parsed.owned && typeof parsed.owned==='object' ? parsed.owned : {},totalPulls:Number.isFinite(parsed.totalPulls)?Math.max(0,parsed.totalPulls):0,ssrCount:Number.isFinite(parsed.ssrCount)?Math.max(0,parsed.ssrCount):0};
+    } catch(e){ return structuredCloneSafe(defaultState); }
+  }
+  function structuredCloneSafe(value){return JSON.parse(JSON.stringify(value));}
+  function saveState(){
+    try { localStorage.setItem('emojiGachaFestivalSave_v1',JSON.stringify(state)); }
+    catch(e){ showToast('保存できませんでした。ブラウザの空き容量を確認してください'); }
+  }
+  function ownedCount(){return characters.filter(c => Number(state.owned[c.id]||0)>0).length;}
+  function updateStats(){
+    $('statOwned').textContent = `${ownedCount()}/${characters.length}`;
+    $('statPulls').textContent = state.totalPulls.toLocaleString('ja-JP');
+    $('statSSR').textContent = state.ssrCount.toLocaleString('ja-JP');
+    $('bookCount').textContent = `${ownedCount()} / ${characters.length} 登録`;
+    $('registeredCount').textContent = ownedCount();
+  }
+  function weightedRarity(){
+    const n = Math.random()*100;
+    let acc = 0;
+    for(const item of rarityWeights){acc += item.weight;if(n<acc)return item.rarity;}
+    return 'N';
+  }
+  function drawOne(){
+    const rarity = weightedRarity();
+    const pool = characters.filter(c => c.rarity===rarity);
+    return pool[Math.floor(Math.random()*pool.length)];
+  }
+  function rarityMarkup(r){return `<span class="rarity-label ${rarityClass[r]}">${r}</span>`;}
+  function doPull(count){
+    if(isPulling) return;
+    isPulling = true;
+    $('singleBtn').disabled = true;
+    $('tenBtn').disabled = true;
+    $('orb').classList.add('spinning');
+    $('orb').textContent = '✨';
+    const pulls = Array.from({length:count},drawOne);
+    setTimeout(() => {
+      let newKinds = 0;
+      for(const c of pulls){
+        if(!state.owned[c.id]) newKinds++;
+        state.owned[c.id] = (Number(state.owned[c.id])||0)+1;
+        if(c.rarity==='SSR') state.ssrCount++;
+      }
+      state.totalPulls += count;
+      saveState(); updateStats(); renderGrid();
+      showResults(pulls,newKinds);
+      $('orb').classList.remove('spinning');
+      $('orb').textContent = '🎁';
+      $('singleBtn').disabled = false;
+      $('tenBtn').disabled = false;
+      isPulling = false;
+    },650);
+  }
+  function showResults(pulls,newKinds){
+    $('resultTitle').textContent = countLabel(pulls.length);
+    $('resultGrid').innerHTML = pulls.map(c => `<div class="result-card rarity-${c.rarity}"><div class="emoji">${c.emoji}</div><div class="name">${escapeHtml(c.name)}</div>${rarityMarkup(c.rarity)}</div>`).join('');
+    $('resultSummary').textContent = `新規登録 ${newKinds}種類！ かぶりも所持数に追加されたよ。`;
+    $('resultModal').classList.add('show');
+  }
+  function countLabel(n){return n===10?'🎉 10連ガチャ結果！':'🎉 ガチャ結果！';}
+  function escapeHtml(str){return String(str).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+  function renderGrid(){
+    const rarity = $('rarityFilter').value;
+    const sort = $('sortSelect').value;
+    const query = $('searchInput').value.trim().toLowerCase();
+    const onlyOwned = $('ownedOnly').checked;
+    let list = characters.filter(c => {
+      const count = Number(state.owned[c.id]||0);
+      return (rarity==='ALL'||c.rarity===rarity) && (!onlyOwned||count>0) && (!query||c.name.toLowerCase().includes(query));
+    });
+    list.sort((a,b)=>{
+      if(sort==='rarity-desc') return rarityOrder[b.rarity]-rarityOrder[a.rarity] || a.id-b.id;
+      if(sort==='rarity-asc') return rarityOrder[a.rarity]-rarityOrder[b.rarity] || a.id-b.id;
+      if(sort==='owned-desc') return (Number(state.owned[b.id]||0)-Number(state.owned[a.id]||0)) || rarityOrder[b.rarity]-rarityOrder[a.rarity];
+      if(sort==='name-asc') return a.name.localeCompare(b.name,'ja');
+      return a.id-b.id;
+    });
+    $('visibleCount').textContent = list.length;
+    if(!list.length){$('characterGrid').innerHTML='<div class="empty">該当するキャラクターがいません。<br>条件を変えてみてね！</div>';return;}
+    $('characterGrid').innerHTML = list.map(c => {
+      const count = Number(state.owned[c.id]||0);
+      const unknown = count===0;
+      return `<button class="char-card rarity-${c.rarity} ${unknown?'unknown':''}" data-char-id="${c.id}" aria-label="${unknown?'未入手':escapeHtml(c.name)}、レア度${c.rarity}"><div class="emoji">${unknown?'❔':c.emoji}</div><div class="char-name">${unknown?'？？？？':escapeHtml(c.name)}</div>${rarityMarkup(c.rarity)}<div class="owned-count">${unknown?'未入手':`所持数 ${count}`}</div></button>`;
+    }).join('');
+    $('characterGrid').querySelectorAll('[data-char-id]').forEach(btn=>onTap(btn,()=>openDetail(Number(btn.dataset.charId))));
+  }
+  function openDetail(id){
+    const c = characters.find(x=>x.id===id); if(!c)return;
+    const count = Number(state.owned[c.id]||0);
+    $('detailEmoji').textContent = count>0?c.emoji:'❔';
+    $('detailName').textContent = count>0?c.name:'？？？？';
+    $('detailRarity').textContent = c.rarity;
+    $('detailRarity').className = `rarity-label ${rarityClass[c.rarity]}`;
+    $('detailDesc').textContent = count>0?c.desc:'まだ出会っていないキャラクター。ガチャで仲間にしよう！';
+    $('detailOwned').textContent = count>0?`所持数：${count}`:'未入手';
+    $('detailModal').classList.add('show');
+  }
+  function closeModal(id){$(id).classList.remove('show');}
+  function showToast(message){
+    const el=$('toast');el.textContent=message;el.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2100);
+  }
+
+  onTap($('singleBtn'),()=>doPull(1));
+  onTap($('tenBtn'),()=>doPull(10));
+  document.querySelectorAll('.tab').forEach(tab=>onTap(tab,()=>{
+    document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===tab));
+    $('gachaSection').classList.toggle('active',tab.dataset.tab==='gacha');
+    $('bookSection').classList.toggle('active',tab.dataset.tab==='book');
+    if(tab.dataset.tab==='book') renderGrid();
+  }));
+  ['rarityFilter','sortSelect','ownedOnly'].forEach(id=>$(id).addEventListener('change',renderGrid));
+  $('searchInput').addEventListener('input',renderGrid);
+  onTap($('resetFilters'),()=>{$('rarityFilter').value='ALL';$('sortSelect').value='rarity-desc';$('ownedOnly').checked=false;$('searchInput').value='';renderGrid();});
+  onTap($('closeResult'),()=>closeModal('resultModal'));
+  onTap($('resultDone'),()=>closeModal('resultModal'));
+  onTap($('closeDetail'),()=>closeModal('detailModal'));
+  onTap($('detailDone'),()=>closeModal('detailModal'));
+  ['resultModal','detailModal'].forEach(id=>onTap($(id),e=>{if(e.target.id===id)closeModal(id);}));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('resultModal');closeModal('detailModal');}});
+  updateStats();renderGrid();
+})();
+</script>
+</body>
+</html>
